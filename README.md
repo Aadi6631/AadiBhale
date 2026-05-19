@@ -25,7 +25,7 @@
 ## 👨‍💻 Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i= cpp,c,java,python,js,html,css,sql" />
+<img src="https://skillicons.dev/icons?i=cpp,c,java,python,js,html,css,sql" />
 </p>
 
 ---
@@ -33,7 +33,7 @@
 ## ⚡ Frameworks & Technologies
 
 <p>
-<img src="https://skillicons.dev/icons?i= react, nodejs , express , mongodb , postgres , supabase" />
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,postgres,supabase" />
 </p>
 
 ---
@@ -41,7 +41,7 @@
 ## 🧰 Developer Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i= vscode , github" />
+<img src="https://skillicons.dev/icons?i= vscode,github" />
 </p>
 
 ---
