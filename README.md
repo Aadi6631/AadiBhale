@@ -1,9 +1,9 @@
-<h1 align="center">Hi 👋, I'm Aditya Bhale</h1>
+<h1 align="center">Hi, I'm Aditya Bhale 👋</h1>
 
-<h3 align="center">Full Stack Developer</h3>
+<h3 align="center"></h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Full+Stack+Developer;AI+%26+ML+Enthusiast;MERN+Stack+Developer;Open+Source+Learner&center=true&width=600&height=50">
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=Full+Stack+Developer;&center=true&width=600&height=50">
 </p>
 
 ---
@@ -41,7 +41,7 @@
 ## 🧰 Developer Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i= vscode,github" />
+<img src="https://skillicons.dev/icons?i=vscode,github" />
 </p>
 
 ---
