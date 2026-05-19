@@ -25,7 +25,7 @@
 ## 👨‍💻 Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=cpp,c,java,python,js,html,css,sql" />
+<img src="https://skillicons.dev/icons?i= cpp,c,java,python,js,html,css,sql" />
 </p>
 
 ---
@@ -33,7 +33,7 @@
 ## ⚡ Frameworks & Technologies
 
 <p>
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,postgres,supabase" />
+<img src="https://skillicons.dev/icons?i= react, nodejs , express , mongodb , postgres , supabase" />
 </p>
 
 ---
@@ -41,7 +41,7 @@
 ## 🧰 Developer Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=vscode,github" />
+<img src="https://skillicons.dev/icons?i= vscode , github" />
 </p>
 
 ---
@@ -59,6 +59,7 @@
 
 # 🚀 Featured Projects
 
+---
 
 👟 SneekSphere – Full Stack E-Commerce Platform
 
@@ -71,6 +72,7 @@
 🔹 Technologies Used:
 `React.js` `Supabase` `PostgreSQL`
 
+---
 
 
 ## 📰 LSTM-Based Fake News Detector
@@ -94,21 +96,6 @@
 
 🔹 Technologies Used:
 `MongoDB` `Express.js` `React.js` `Node.js` `Flask` `Machine Learning`
-
----
-
-## 👟 SneekSphere – Full Stack E-Commerce Platform
-
-🔹 Engineered a scalable e-commerce platform with dynamic product listings and advanced filtering.
-
-🔹 Implemented secure authentication using Supabase and PostgreSQL backend integration.
-
-🔹 Built responsive UI with optimized user experience.
-
-🔹 Technologies Used:
-`React.js` `Supabase` `PostgreSQL`
-
-
 
 
 
